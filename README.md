@@ -1,6 +1,6 @@
 # Tommaso Bredariol
 
-CTO & full-stack developer. I build and ship products end to end, from the database up to the pixels.
+Coding will die in 2027.
 
 ### Projects
 - **[Code2Quest](https://github.com/tictacguy/code2quest)**: a turn-based fantasy RPG with pixel art, played in the browser. Built with Rust and WebAssembly. [Play it online](https://tictacguy.github.io/code2quest/).
