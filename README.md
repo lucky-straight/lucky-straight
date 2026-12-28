@@ -1,5 +1,3 @@
-# Tommaso Bredariol
-
 Coding will die in 2027.
 
 ### Projects
