@@ -7,6 +7,3 @@ Coding will die in 2027.
 - **[SIRAgent](https://github.com/tictacguy/sir-agent)** [![PyPI](https://img.shields.io/pypi/v/sir-agent)](https://pypi.org/project/sir-agent/): Python SDK that runs a whole agent action graph from a single LLM call, with evolutionary memory.
 - **[MetaReasoning](https://github.com/tictacguy/meta-reasoning)** [![PyPI](https://img.shields.io/pypi/v/meta-reasoning)](https://pypi.org/project/meta-reasoning/): a framework for heteronomous meta-reasoning in LLMs, where the model generates and the reasoning is governed from outside.
 - **[Code2Quest](https://github.com/tictacguy/code2quest)**: a turn-based fantasy RPG with pixel art, played in the browser. Built with Rust and WebAssembly. [Play it online](https://tictacguy.github.io/code2quest/).
-
-### Elsewhere
-[tommasobredariol.com](https://tommasobredariol.com): my portfolio and the products I work on. It is a real, sandboxed Linux shell in your browser, so poke around.
